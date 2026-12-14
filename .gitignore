@@ -1,0 +1,6 @@
+node_modules/
+*.jsonl
+queue.json
+email.html
+*.tmp
+.env
